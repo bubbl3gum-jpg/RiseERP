@@ -1,0 +1,19 @@
+SalesCompass | Local demo
+
+1. Unzip the entire folder. Install Node.js 24 with npm if needed.
+2. Open Terminal or PowerShell in the SalesCompass folder, next to package.json.
+3. Run this command
+
+   npm run demo
+
+4. Leave that terminal open. On first run, npm downloads dependencies and
+   builds the app. Open http://127.0.0.1:5177/sales-entry when ready.
+5. Sign in with admin@example.test and the random password printed in the
+   terminal. Choose Demo Boutique. Open New Sale, search for DEMO-001 and
+   press Enter. Confirm the price of Rp 125,000, then click Record Sale.
+6. Check Home and Store Inventory. Delete the test transaction under Sales
+   Entry to restore the item. Press Ctrl+C in the terminal to stop.
+
+For a second test, see README.md. The local data persists between starts.
+Do not enter real customer, staff, payment or family business data here.
+Keep the source private. The separate portfolio uses demo screenshots only.

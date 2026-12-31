@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+*.tar.gz
+.env
+.replit
+uploads/
+scratch/
+
+# Generated local demonstration data and credentials
+.demo/
+.en
+.env.*
+!.env.example
+attached_assets/
